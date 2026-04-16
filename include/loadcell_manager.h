@@ -1,0 +1,21 @@
+#ifndef LOADCELL_MANAGER_H
+#define LOADCELL_MANAGER_H
+
+#include <Arduino.h>
+
+void initLoadCell();
+void updateLoadCell();
+
+float getPesoBrutoKg();
+float getPesoFiltradoKg();
+long getLoadCellOffset();
+float getLoadCellFactor();
+
+void tareLoadCell();
+void startCalibrationMode();
+void processLoadCellSerial();
+
+bool isLoadCellCalibrationWaiting();
+bool isLoadCellPaused();
+
+#endif
