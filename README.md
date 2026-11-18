@@ -2,6 +2,10 @@
 
 Stable base firmware for an ESP32 beehive sensor node with load cell measurement, dual DHT22 monitoring and OLED display.
 
+> Part of the **[Smart Beehive Monitoring System](https://github.com/rusilveira/rusilveira#smart-beehive-monitoring-system)**: [sensor node](https://github.com/rusilveira/esp32-beehive-sensor-node-lora) · [LoRa link](https://github.com/rusilveira/esp32-lora-reliable-link) · [gateway](https://github.com/rusilveira/esp32-beehive-lora-gateway) · [API](https://github.com/rusilveira/mms-backend) · [dashboard](https://github.com/rusilveira/mms-frontend)
+>
+> **Development stage 1 of 3.** Kept as a reference. The final firmware, with LoRa transmission, is [esp32-beehive-sensor-node-lora](https://github.com/rusilveira/esp32-beehive-sensor-node-lora).
+
 ## Overview
 
 This repository contains the validated base firmware for a smart beehive sensor node built with ESP32.
@@ -89,6 +93,19 @@ src/
   main.cpp 
 ```
 
+## Build and flash
+
+Requires [PlatformIO](https://platformio.org/) (VS Code extension or CLI).
+
+```bash
+git clone https://github.com/rusilveira/esp32-beehive-sensor-node-base.git
+cd esp32-beehive-sensor-node-base
+pio run --target upload
+pio device monitor
+```
+
+---
+
 ## Status
 
 This version has been validated on bench tests with:
@@ -98,3 +115,14 @@ This version has been validated on bench tests with:
 - valid DHT22 readings
 - OLED display operation
 - integrated modular firmware execution
+
+---
+
+## Author
+
+**Ruan Silveira** · Industrial instrumentation technician and Electrical Engineering student  
+[GitHub](https://github.com/rusilveira) · [LinkedIn](https://www.linkedin.com/in/ruan-silveira-494110257)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
