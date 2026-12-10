@@ -6,6 +6,8 @@ Stable base firmware for an ESP32 beehive sensor node with load cell measurement
 >
 > **Development stage 1 of 3.** Kept as a reference. The final firmware, with LoRa transmission, is [esp32-beehive-sensor-node-lora](https://github.com/rusilveira/esp32-beehive-sensor-node-lora).
 
+> **TCC field campaign:** the complete system that ran in the field campaign (30/05 to 06/06/2026) is consolidated in [stingless-bee-iot](https://github.com/rusilveira/stingless-bee-iot), tag `v1.0-campanha`. This stage is kept as a development record.
+
 ## Overview
 
 This repository contains the validated base firmware for a smart beehive sensor node built with ESP32.
